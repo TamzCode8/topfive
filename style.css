@@ -1,0 +1,27 @@
+body{
+    background-color: azure;
+    font-family: "Google Sans Flex", sans-serif;
+}
+div > p{
+    text-align: center;
+}
+div > img{
+    width: 350px;
+    height: 300px;
+    margin: 10px;
+    border-radius: 5px;
+} 
+.suya , .tuwo-shinkafa , .masa , .fura-da-nono , .dan-wanke{
+    width: 370px;
+    height: 550px;
+    background-color: white;
+    border-radius: 5px;
+    filter: drop-shadow(4px 4px 8px rgba(0, 0, 0, 0.4));
+}
+@media (min-width:320px) and (max-width:430px){
+    .suya , .tuwo-shinkafa , .masa , .fura-da-nono , .dan-wanke{
+        background-color: lightpink;
+        color: red;
+    }
+}
+
